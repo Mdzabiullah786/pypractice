@@ -9,6 +9,14 @@ print(d)
 from functools import reduce 
 q = reduce(lambda x,y : x+y, d)
 print(q)'''
+'''CBT Question'''
+words = list(input().split(","))
+is_palindrome=lambda x: x == x[::-1]
+palindrome_list = list(filter(is_palindrome,words))
+if palindrome_list:
+    print(palindrome_list)
+else:
+    print("No palindrome found")
 # global scoping or local scoping 
 '''x = 10
 
@@ -187,4 +195,3 @@ for i in marks:
         li.append(i)
 print(count)
 print(li)
-

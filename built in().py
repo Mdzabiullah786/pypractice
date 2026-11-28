@@ -1,9 +1,9 @@
 # What is alias in python  ?
 '''it means give the another variable  to the same object that has allready  asighned by other variable ''' 
-l1 = [1,2,3,4,5] # assighning 
-l2 = l1 # aliashing 
+'''l1 = [1,2,3,4]
+l2 = l1
 l1.remove(4)
-print(l2)
+print(l2)'''
 # built in funcn().py
 
 
@@ -58,6 +58,23 @@ print("Transpose of the Matrix:",trans)'''
 # now we will do the same using list comprehension
 # trans1=[[matrix[j][i] for j in range(r)] for i in range(c)]
 # print("Transpose of the Matrix using list comprehension:",trans1)
+'''CBT2 Question {1} here we cant take else part in dictionary comprehension if we want  one Invalid and Match the test case ''' 
+'''n = int(input())
+number_dict = {i: i**2 for i in range(1,n+1) if i %2 == 0}
+if not number_dict:
+    print("Invalid")
+else:
+    print(number_dict)'''
+#Question {2}
+str = input()
+for i in range(len(str)):
+    if str.count(str[i])>1:
+        if str.index(str[i])  == i:
+            print(str[i],end="")
+        
+    else:
+        print(str[i], end="")
+        
 
 
 #  function:
